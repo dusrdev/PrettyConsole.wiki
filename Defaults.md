@@ -1,4 +1,4 @@
-## Colors
+## 1. Colors
 
 the package uses 6 default colors to create a uniform output and input, these colors are:
 
