@@ -29,4 +29,5 @@ public static bool Confirm(ReadOnlySpan<char> message)
 This is used to confirm a boolean choice from the user, such as "Save output"... it will handle the input with the message.  
 inputs such as "y", "yes" or line break (pressing Enter) will be parsed as `true`.  
 all the rest will be regarded as `false`.  
-This input method _ignores case_.
+
+* This input method ignores case.
