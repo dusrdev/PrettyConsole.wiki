@@ -1,11 +1,11 @@
-## Default abstractions:
+## Default abstractions
 
 ```
 public static void Write(object o)
 public static void WriteLine(object o)
 ```
 
-## Output with color:
+## Output with color
 
 ```
 public static void Write(object o, ConsoleColor color)
