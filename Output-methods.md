@@ -1,4 +1,4 @@
-## The default abstractions over `System.Console` are:
+## Default abstractions:
 
 ```
 public static void Write(object o)
@@ -26,7 +26,7 @@ this is the recommended way to use colors because the package has 5 default colo
 when used like this it will make the output seem much more uniform and will be easier to code.
 if you want, you can override the defaults -> like this
 
- ## Output while customizing parts of the same output with different colors
+ ## Multi-color output
 
 ```
 public static void Write(params (object item, Color color)[] elements)
